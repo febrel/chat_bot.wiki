@@ -1,4 +1,4 @@
-# Actividades a realizar!
+# Actividades a realizar
 ## Con un cordial saludo y de acuerdo a reunión mantenida detallo el curso y las actividades a realizar:
 * Herramienta calibre, investigar si existe alguna otra.
 * Descargar el curso
